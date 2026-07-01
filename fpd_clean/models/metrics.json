@@ -1,0 +1,348 @@
+{
+  "instagram": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        160,
+        0
+      ],
+      [
+        0,
+        160
+      ]
+    ],
+    "feature_count": 51,
+    "training_samples": 1280,
+    "test_samples": 320,
+    "top_features": [
+      [
+        "full_name_word_count",
+        0.07
+      ],
+      [
+        "username_digit_count",
+        0.055
+      ],
+      [
+        "bio_word_count",
+        0.055
+      ],
+      [
+        "posting_frequency_score",
+        0.055
+      ],
+      [
+        "stories_per_week",
+        0.055
+      ],
+      [
+        "account_age_days",
+        0.05
+      ],
+      [
+        "avg_caption_length",
+        0.05
+      ],
+      [
+        "avg_likes_per_post",
+        0.045
+      ],
+      [
+        "avg_comments_per_post",
+        0.045
+      ],
+      [
+        "repeated_hashtag_ratio",
+        0.045
+      ]
+    ],
+    "features": [
+      "username_length",
+      "username_digit_count",
+      "username_has_special_char",
+      "full_name_length",
+      "full_name_word_count",
+      "has_profile_pic",
+      "is_private",
+      "is_verified",
+      "bio_length",
+      "bio_word_count",
+      "bio_has_url",
+      "bio_has_phone",
+      "bio_has_emoji",
+      "followers_count",
+      "following_count",
+      "posts_count",
+      "follower_following_ratio",
+      "posts_per_follower",
+      "following_per_follower",
+      "avg_likes_per_post",
+      "avg_comments_per_post",
+      "engagement_rate",
+      "account_age_days",
+      "days_since_last_post",
+      "posts_per_month",
+      "posting_frequency_score",
+      "avg_caption_length",
+      "avg_hashtag_count",
+      "avg_mention_count",
+      "uses_generic_captions",
+      "repeated_hashtag_ratio",
+      "mutual_followers_count",
+      "blocked_by_count",
+      "spam_report_count",
+      "similar_accounts_flagged",
+      "login_frequency_score",
+      "unusual_login_location",
+      "bot_activity_score",
+      "purchased_followers_score",
+      "username_changes",
+      "profile_pic_changes",
+      "highlights_count",
+      "tagged_posts_count",
+      "avg_views_per_reel",
+      "stories_per_week",
+      "reels_count",
+      "igtv_count",
+      "shopping_posts",
+      "collab_posts",
+      "live_sessions_count",
+      "external_url_changes"
+    ]
+  },
+  "facebook": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        140,
+        0
+      ],
+      [
+        0,
+        140
+      ]
+    ],
+    "feature_count": 52,
+    "training_samples": 1120,
+    "test_samples": 280,
+    "top_features": [
+      [
+        "posting_frequency_score",
+        0.055
+      ],
+      [
+        "purchased_followers_score",
+        0.055
+      ],
+      [
+        "groups_joined",
+        0.05
+      ],
+      [
+        "check_ins_count",
+        0.05
+      ],
+      [
+        "avg_likes_per_post",
+        0.045
+      ],
+      [
+        "posts_per_month",
+        0.045
+      ],
+      [
+        "login_frequency_score",
+        0.04
+      ],
+      [
+        "full_name_word_count",
+        0.035
+      ],
+      [
+        "blocked_by_count",
+        0.035
+      ],
+      [
+        "pages_liked",
+        0.035
+      ]
+    ],
+    "features": [
+      "username_length",
+      "username_digit_count",
+      "username_has_special_char",
+      "full_name_length",
+      "full_name_word_count",
+      "has_profile_pic",
+      "is_private",
+      "is_verified",
+      "bio_length",
+      "bio_word_count",
+      "bio_has_url",
+      "bio_has_phone",
+      "bio_has_emoji",
+      "followers_count",
+      "following_count",
+      "posts_count",
+      "follower_following_ratio",
+      "posts_per_follower",
+      "following_per_follower",
+      "avg_likes_per_post",
+      "avg_comments_per_post",
+      "engagement_rate",
+      "account_age_days",
+      "days_since_last_post",
+      "posts_per_month",
+      "posting_frequency_score",
+      "avg_caption_length",
+      "avg_hashtag_count",
+      "avg_mention_count",
+      "uses_generic_captions",
+      "repeated_hashtag_ratio",
+      "mutual_followers_count",
+      "blocked_by_count",
+      "spam_report_count",
+      "similar_accounts_flagged",
+      "login_frequency_score",
+      "unusual_login_location",
+      "bot_activity_score",
+      "purchased_followers_score",
+      "username_changes",
+      "profile_pic_changes",
+      "friends_count",
+      "groups_joined",
+      "pages_liked",
+      "events_attended",
+      "check_ins_count",
+      "reviews_count",
+      "photos_count",
+      "videos_count",
+      "shares_count",
+      "reactions_given",
+      "cover_photo_changes"
+    ]
+  },
+  "youtube": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "confusion_matrix": [
+      [
+        100,
+        0
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "feature_count": 54,
+    "training_samples": 800,
+    "test_samples": 200,
+    "top_features": [
+      [
+        "engagement_rate",
+        0.059999999999999984
+      ],
+      [
+        "username_digit_count",
+        0.04999999999999999
+      ],
+      [
+        "avg_likes_per_post",
+        0.04999999999999999
+      ],
+      [
+        "avg_video_duration_sec",
+        0.04999999999999999
+      ],
+      [
+        "posts_count",
+        0.04499999999999999
+      ],
+      [
+        "days_since_last_post",
+        0.04499999999999999
+      ],
+      [
+        "avg_video_views",
+        0.04499999999999999
+      ],
+      [
+        "channel_keywords_count",
+        0.04499999999999999
+      ],
+      [
+        "bot_activity_score",
+        0.039999999999999994
+      ],
+      [
+        "login_frequency_score",
+        0.034999999999999996
+      ]
+    ],
+    "features": [
+      "username_length",
+      "username_digit_count",
+      "username_has_special_char",
+      "full_name_length",
+      "full_name_word_count",
+      "has_profile_pic",
+      "is_private",
+      "is_verified",
+      "bio_length",
+      "bio_word_count",
+      "bio_has_url",
+      "bio_has_phone",
+      "bio_has_emoji",
+      "followers_count",
+      "following_count",
+      "posts_count",
+      "follower_following_ratio",
+      "posts_per_follower",
+      "following_per_follower",
+      "avg_likes_per_post",
+      "avg_comments_per_post",
+      "engagement_rate",
+      "account_age_days",
+      "days_since_last_post",
+      "posts_per_month",
+      "posting_frequency_score",
+      "avg_caption_length",
+      "avg_hashtag_count",
+      "avg_mention_count",
+      "uses_generic_captions",
+      "repeated_hashtag_ratio",
+      "mutual_followers_count",
+      "blocked_by_count",
+      "spam_report_count",
+      "similar_accounts_flagged",
+      "login_frequency_score",
+      "unusual_login_location",
+      "bot_activity_score",
+      "purchased_followers_score",
+      "username_changes",
+      "profile_pic_changes",
+      "total_views",
+      "video_count",
+      "avg_video_duration_sec",
+      "avg_video_likes",
+      "avg_video_dislikes",
+      "avg_video_comments",
+      "avg_video_views",
+      "playlists_count",
+      "community_posts_count",
+      "shorts_count",
+      "has_channel_art",
+      "channel_keywords_count",
+      "about_section_length"
+    ]
+  }
+}
